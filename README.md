@@ -1,3 +1,3 @@
-# Intellistra-Renovation
+# renovation-erp
 
 Renovation ERP — powered by APPNEURAL
